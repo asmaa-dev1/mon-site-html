@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Love You Khalid Dahbi 💛</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Great+Vibes&display=swap');
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            overflow: hidden;
+            background: linear-gradient(135deg, #1a0a0a 0%, #2d0a0a 50%, #400a0a 100%);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            font-family: 'Playfair Display', serif;
+            cursor: pointer;
+        }
+        
+        /* Click Effect */
+        .click-effect {
+            position: absolute;
+            font-size: 2rem;
+            font-weight: 700;
+            color: #FF0000;
+            text-shadow: 0 0 20px rgba(255, 0, 0, 0.8),
+                         0 0 40px rgba(255, 0, 0, 1);
+            animation: popUp 1.5s ease-out forwards;
+            pointer-events: none;
+            z-index: 100;
+            font-family: 'Great Vibes', cursive;
+        }
+        
+        @keyframes popUp {
+            0% {
+                opacity: 0;
+                transform: scale(0) translateY(0) rotate(-10deg);
+            }
+            30% {
+                opacity: 1;
+                transform: scale(1.8) translateY(-30px) rotate(5deg);
+            }
+            100% {
+                opacity: 0;
+                transform: scale(0.5) translateY(-120px) rotate(10deg);
+            }
+        }
+        
+        /* Main Message */
+        .main-message {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            animation: fadeInScale 2s ease-out;
+        }
+        
+        .main-message h1 {
+            font-family: 'Great Vibes', cursive;
+            font-size: 5.5rem;
+            color: #FF0000;
+            text-shadow: 0 0 30px rgba(255, 0, 0, 0.8),
+                         0 0 60px rgba(255, 0, 0, 0.6),
+                         0 0 90px rgba(255, 0, 0, 0.4);
+            animation: glow 2.5s ease-in-out infinite;
+            margin-bottom: 1rem;
+        }
+        
+        .main-message .name {
+            font-family: 'Playfair Display', serif;
+            font-size: 6.5rem;
+            font-weight: 900;
+            background: linear-gradient(45deg, #FF0000, #DC143C, #FF1493, #FF0000);
+            background-size: 300% 300%;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientShift 4s ease infinite, float 3s ease-in-out infinite;
+            display: block;
+            margin-top: 1.5rem;
+            filter: drop-shadow(0 0 25px rgba(255, 0, 0, 0.9));
+            letter-spacing: 3px;
+        }
+        
+        .subtitle {
+            font-size: 2rem;
+            color: #FF0000;
+            margin-top: 2rem;
+            font-weight: 600;
+            text-shadow: 0 0 15px rgba(255, 0, 0, 0.8);
+            animation: pulse 2s ease-in-out infinite;
+            font-family: 'Playfair Display', serif;
+        }
+        
+        /* Floating Hearts - RED */
+        .heart {
+            position: absolute;
+            font-size: 2.5rem;
+            animation: floatUp 6s ease-in infinite;
+            opacity: 0;
+            pointer-events: none;
+            filter: drop-shadow(0 0 15px rgba(255, 0, 0, 0.9));
+        }
+        
+        /* Sparkles */
+        .sparkle {
+            position: absolute;
+            width: 8px;
+            height: 8px;
+            background: #FF0000;
+            border-radius: 50%;
+            animation: sparkleAnim 2s ease-out infinite;
+            box-shadow: 0 0 20px rgba(255, 0, 0, 0.9);
+        }
+        
+        /* Love Messages Floating */
+        .love-message {
+            position: absolute;
+            font-family: 'Great Vibes', cursive;
+            font-size: 2rem;
+            color: #FF0000;
+            font-weight: 400;
+            text-shadow: 0 0 20px rgba(255, 0, 0, 0.9),
+                         0 0 40px rgba(255, 0, 0, 0.6);
+            animation: floatMessage 9s ease-in-out infinite;
+            opacity: 0;
+        }
+        
+        /* Particles Background */
+        .particle {
+            position: absolute;
+            width: 5px;
+            height: 5px;
+            background: #FF0000;
+            border-radius: 50%;
+            animation: particleFloat 12s linear infinite;
+            box-shadow: 0 0 15px rgba(255, 0, 0, 0.7);
+        }
+        
+        @keyframes fadeInScale {
+            0% {
+                opacity: 0;
+                transform: scale(0.3) rotate(-5deg);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1) rotate(0deg);
+            }
+        }
+        
+        @keyframes glow {
+            0%, 100% {
+                text-shadow: 0 0 30px rgba(255, 0, 0, 0.8),
+                             0 0 60px rgba(255, 0, 0, 0.6),
+                             0 0 90px rgba(255, 0, 0, 0.4);
+            }
+            50% {
+                text-shadow: 0 0 50px rgba(255, 0, 0, 1),
+                             0 0 100px rgba(255, 0, 0, 0.8),
+                             0 0 150px rgba(255, 0, 0, 0.6);
+            }
+        }
+        
+        @keyframes pulse {
+            0%, 100% {
+                transform: scale(1);
+                opacity: 0.9;
+            }
+            50% {
+                transform: scale(1.08);
+                opacity: 1;
+            }
+        }
+        
+        @keyframes gradientShift {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+        
+        @keyframes float {
+            0%, 100% {
+                transform: translateY(0px);
+            }
+            50% {
+                transform: translateY(-25px);
+            }
+        }
+        
+        @keyframes floatUp {
+            0% {
+                bottom: -15%;
+                opacity: 0;
+                transform: translateX(0) rotate(0deg) scale(0.4);
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                bottom: 115%;
+                opacity: 0;
+                transform: translateX(120px) rotate(360deg) scale(1.3);
+            }
+        }
+        
+        @keyframes sparkleAnim {
+            0% {
+                opacity: 0;
+                transform: scale(0) rotate(0deg);
+            }
+            50% {
+                opacity: 1;
+                transform: scale(2.5) rotate(180deg);
+            }
+            100% {
+                opacity: 0;
+                transform: scale(0) rotate(360deg);
+            }
+        }
+        
+        @keyframes floatMessage {
+            0% {
+                opacity: 0;
+                transform: translateY(0) scale(0.7) rotate(-8deg);
+            }
+            20% {
+                opacity: 1;
+                transform: translateY(-40px) scale(1) rotate(0deg);
+            }
+            80% {
+                opacity: 1;
+                transform: translateY(-80px) scale(1) rotate(8deg);
+            }
+            100% {
+                opacity: 0;
+                transform: translateY(-130px) scale(0.7) rotate(-8deg);
+            }
+        }
+        
+        @keyframes particleFloat {
+            0% {
+                transform: translateY(110vh) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-110vh) translateX(150px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .main-message h1 {
+                font-size: 3.5rem;
+            }
+            .main-message .name {
+                font-size: 4rem;
+            }
+            .subtitle {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="main-message">
+        <h1>I Love You</h1>
+        <span class="name">Khalid Dahbi</span>
+        <p class="subtitle">❤️ Click Anywhere ❤️</p>
+    </div>
+
+    <script>
+        const loveMessages = [
+            'I Love You',
+            'You Are My Everything',
+            'Forever Yours',
+            'My Heart Belongs To You',
+            'You Complete Me',
+            'My Soulmate',
+            'Always & Forever',
+            'You Are My World',
+            'Endless Love',
+            'My Only One',
+            'Together Forever',
+            'You Make Me Happy',
+            'My Sunshine',
+            'Love Of My Life',
+            'You Are Perfect',
+            'My Dream Come True',
+            'Eternally Yours',
+            'I Adore You',
+            'My Everything'
+        ];
+        
+        // Create Floating Hearts - RED
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.className = 'heart';
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDuration = (Math.random() * 3 + 4.5) + 's';
+            heart.style.animationDelay = Math.random() * 2 + 's';
+            heart.style.fontSize = (Math.random() * 2 + 1.8) + 'rem';
+            document.body.appendChild(heart);
+            
+            setTimeout(() => heart.remove(), 9000);
+        }
+        
+        // Create Sparkles
+        function createSparkle() {
+            const sparkle = document.createElement('div');
+            sparkle.className = 'sparkle';
+            sparkle.style.left = Math.random() * 100 + '%';
+            sparkle.style.top = Math.random() * 100 + '%';
+            sparkle.style.animationDelay = Math.random() + 's';
+            document.body.appendChild(sparkle);
+            
+            setTimeout(() => sparkle.remove(), 2000);
+        }
+        
+        // Create Love Messages
+        function createLoveMessage() {
+            const message = document.createElement('div');
+            message.className = 'love-message';
+            message.textContent = loveMessages[Math.floor(Math.random() * loveMessages.length)];
+            message.style.left = Math.random() * 75 + 12 + '%';
+            message.style.top = Math.random() * 75 + 12 + '%';
+            message.style.animationDelay = Math.random() * 2.5 + 's';
+            document.body.appendChild(message);
+            
+            setTimeout(() => message.remove(), 9000);
+        }
+        
+        // Create Particles
+        function createParticle() {
+            const particle = document.createElement('div');
+            particle.className = 'particle';
+            particle.style.left = Math.random() * 100 + '%';
+            particle.style.animationDuration = (Math.random() * 6 + 10) + 's';
+            particle.style.animationDelay = Math.random() * 4 + 's';
+            document.body.appendChild(particle);
+            
+            setTimeout(() => particle.remove(), 16000);
+        }
+        
+        // Click Effect - EXPLOSIVE!
+        document.body.addEventListener('click', function(e) {
+            // Create explosion of hearts at click position
+            for(let i = 0; i < 12; i++) {
+                const heart = document.createElement('div');
+                heart.className = 'heart';
+                heart.innerHTML = '❤️';
+                heart.style.left = e.clientX + 'px';
+                heart.style.top = e.clientY + 'px';
+                heart.style.animationDuration = '2.5s';
+                heart.style.animationDelay = (i * 0.08) + 's';
+                heart.style.fontSize = (Math.random() * 2 + 1.5) + 'rem';
+                document.body.appendChild(heart);
+                
+                setTimeout(() => heart.remove(), 3500);
+            }
+            
+            // Show love message at click position
+            const clickMsg = document.createElement('div');
+            clickMsg.className = 'click-effect';
+            clickMsg.textContent = loveMessages[Math.floor(Math.random() * loveMessages.length)];
+            clickMsg.style.left = e.clientX + 'px';
+            clickMsg.style.top = e.clientY + 'px';
+            document.body.appendChild(clickMsg);
+            
+            setTimeout(() => clickMsg.remove(), 1500);
+            
+            // Create extra sparkles burst
+            for(let i = 0; i < 15; i++) {
+                setTimeout(() => createSparkle(), i * 40);
+            }
+        });
+        
+        // Generate elements at intervals
+        setInterval(createHeart, 350);
+        setInterval(createSparkle, 200);
+        setInterval(createLoveMessage, 2200);
+        setInterval(createParticle, 130);
+        
+        // Initial burst
+        for(let i = 0; i < 30; i++) {
+            setTimeout(createHeart, i * 90);
+            setTimeout(createSparkle, i * 45);
+            setTimeout(createParticle, i * 70);
+        }
+    </script>
+</body>
+</html>
